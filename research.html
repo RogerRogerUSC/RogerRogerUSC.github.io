@@ -12,41 +12,52 @@
   </script>
 
   <meta charset="utf-8" />
-  <title>Zhe Li</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research | Zhe Li</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500&amp;family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/style.css" />
-  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
   <script defer src="assets/js/site.js"></script>
 </head>
 
 <body>
-  <table id="tlayout">
-    <tr>
-      <td id="layout-menu">
-        <div class="menu-category">Zhe Li</div>
-        <div class="menu-item"><a href="index.html">Home</a></div>
-        <div class="menu-item"><a href="publications.html">Publication</a></div>
-        <div class="menu-item"><a href="research.html" class="current">Research</a></div>
-        <div class="menu-item"><a href="services.html">Service</a></div>
-        <div class="menu-item"><a href="awards.html">Award</a></div>
-      </td>
+  <div class="page-wrap">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">About</a>
+        <a href="publications.html">Publications</a>
+        <a href="research.html" class="current">Research</a>
+        <a href="services.html">Services</a>
+        <a href="awards.html">Awards</a>
+      </nav>
+    </header>
 
-      <td id="layout-content">
-        <div id="toptitle">
-          <h1>Research Projects</h1>
-        </div>
+    <main>
+      <h1 class="page-heading">Research Projects</h1>
 
+      <section>
         <h2>Project I: Zeroth-Order Optimization</h2>
 
-        <h3>Understanding Learning Dynamics of Zeroth-Order Optimiztaion</h3>
-        <div class="pdf-figure" data-pdf-src="assets/figures/zo-learning-dynamics.pdf" data-pdf-scale="3">
-          <p class="pdf-figure-status">Loading figure...</p>
-        </div>
+        <h3>Understanding Learning Dynamics of Zeroth-Order Optimization</h3>
+        <figure class="research-figure">
+          <img
+            src="assets/figures/zo-learning-dynamics.png"
+            alt="Randomly projected empirical Neural Tangent Kernel for zeroth-order optimization"
+            width="2288"
+            height="488"
+          />
+          <figcaption>
+            <b>Figure 1.</b> Randomly projected empirical Neural Tangent Kernel governing zeroth-order learning dynamics.
+            <span class="figure-zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
         <p>
           Despite the growing success of zeroth-order (ZO) optimization in large-scale learning, a fundamental question
           remains: <b>why can ZO work effectively for models with billions of parameters?</b>
           Classical convergence analyses often predict a strong dependence on parameter dimension, but
           provide limited insight into how ZO actually learns. In our <b>ZO Learning Dynamics</b>
-          [<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>],
+          [<a href="https://openreview.net/forum?id=UTIylOfVUb">ICML 2026</a>],
           we study ZO optimization from a kernel perspective and show that its learning dynamics are
           governed by a randomly projected empirical Neural Tangent Kernel.
           Leveraging the <b>Johnson-Lindenstrauss lemma</b>, we show that this random projection can
@@ -64,9 +75,9 @@
           structure of ZO updates: each gradient scalar paired with a random seed used to generate
           and reconstruct the corresponding perturbation vector.
           Building on this principle, we further develop <b>HiSo</b>
-          [<a href="https://openreview.net/forum?id=lJqssVKeR7&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICLR 2026</a>]
+          [<a href="https://openreview.net/forum?id=lJqssVKeR7">ICLR 2026</a>]
           to overcome the slow convergence of conventional ZO methods through Hessian-informed optimization,
-          and <b>ZO-SignSGD</b> [<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/document/11443933">Asilomar 2025</a>]
+          and <b>ZO-SignSGD</b> [<a href="https://ieeexplore.ieee.org/document/11443933">Asilomar 2025</a>]
           to improve communication efficiency and Byzantine robustness through sign-based updates.
           Together, these methods establish ZO optimization as a new communication
           primitive for scalable, efficient, and robust FL.
@@ -76,26 +87,38 @@
         <p>
           Training LLMs across resource-constrained devices is fundamentally limited by memory,
           communication, and system heterogeneity. We first address these challenges with <b>MU-SplitFed</b>
-          [<a href="https://openreview.net/forum?id=MOAmJKj2Uc&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2025%2FConference%2FAuthors%23your-submissions)">NeurIPS 2025</a>],
+          [<a href="https://openreview.net/forum?id=MOAmJKj2Uc">NeurIPS 2025</a>],
           which combines ZO optimization with unbalanced server-client updates to reduce communication
           rounds and mitigate straggler-induced latency in split federated learning. Building on the
           potential of ZO for resource-constrained training, we develop <b>HOSL</b>
-          [<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/abstract/document/11568241?casa_token=6jvuUacC4HYAAAAA:h32CDnKJ1ba9rtTLxd2oNf-SiahOXOPDzaKidbI8DDYB51aOKZFoY8_59MmXmacY2I2vSLuHdA">WiOpt 2026</a>],
+          [<a href="https://ieeexplore.ieee.org/document/11568241">WiOpt 2026</a>],
           a hybrid-order framework that combines memory-efficient ZO optimization on constrained clients
           with first-order optimization on powerful servers. We further extend ZO to model-parallel
           LLM fine-tuning with <b>SparQ</b>
-          [<a href="https://openreview.net/forum?id=9wpm4fbBJI&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)">TMLR 2026</a>],
+          [<a href="https://openreview.net/forum?id=9wpm4fbBJI">TMLR 2026</a>],
           which integrates ZO optimization with activation sparsity to jointly reduce memory and
           communication overhead. Together, these methods demonstrate how ZO optimization can enable
           scalable training across heterogeneous and resource-constrained computing environments.
         </p>
+      </section>
 
+      <section>
         <h2>Project II: Federated Learning</h2>
 
         <h3>Federated Learning under Arbitrary Client Participation</h3>
-        <div class="pdf-figure" data-pdf-src="assets/figures/focus.pdf" data-pdf-scale="8">
-          <p class="pdf-figure-status">Loading figure...</p>
-        </div>
+        <figure class="research-figure">
+          <img
+            src="assets/figures/focus.png"
+            alt="Stochastic matrix representations for pull, push, and bi-directional communication models in FOCUS"
+            width="2035"
+            height="689"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Figure 2.</b> Stochastic matrix modeling of client participation, pull/push updates, and bi-directional aggregation in FOCUS.
+            <span class="figure-zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
         <p>
           FL in practice often operates with only a subset of clients participating in
           each communication round. When client availability is heterogeneous and unpredictable, such
@@ -113,28 +136,40 @@
 
         <h3>Communication-Efficient Federated Learning</h3>
         <p>See Project I: Zeroth-Order Optimization for Federated LLM Fine-Tuning.</p>
+      </section>
 
-        <h2>Project III: Understanding Learning and Optimization Mechanisms.</h2>
-        <div class="pdf-figure" data-pdf-src="assets/figures/subliminal-learning.pdf" data-pdf-scale="8">
-          <p class="pdf-figure-status">Loading figure...</p>
-        </div>
+      <section>
+        <h2>Project III: Understanding Learning and Optimization Mechanisms</h2>
+        <figure class="research-figure">
+          <img
+            src="assets/figures/subliminal-learning.png"
+            alt="Overview of subliminal distillation via ghost matching and three core mechanistic questions"
+            width="2116"
+            height="1003"
+            loading="lazy"
+          />
+          <figcaption>
+            <b>Figure 3.</b> Overview of subliminal distillation (ghost matching) between teacher and student models and three core mechanistic questions.
+            <span class="figure-zoom-hint">(Click to zoom)</span>
+          </figcaption>
+        </figure>
         <p>
           This project is driven by a fundamental question: <b>WHY do certain learning/optimization approaches work?</b>
           First, we ask why <b>zeroth-order optimization</b>, despite its classical dimension-dependent
           limitations, can effectively fine-tune LLMs with billions of parameters. We answer this question by connecting
           ZO learning dynamics to first-order learning through random projection theory, showing that the approximation
           quality can depend primarily on the number of perturbations and output dimension rather than the massive parameter dimension
-          [<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>].
+          [<a href="https://openreview.net/forum?id=UTIylOfVUb">ICML 2026</a>].
           Second, we ask why <b>subliminal learning</b> works: how can a student acquire task knowledge from seemingly
           unrelated outputs without explicit task supervision? Using the empirical Neural Tangent
           Kernel, we characterize how learning signals propagate from ghost-output supervision
           to task predictions, revealing the mechanism behind this unexpected knowledge transfer and
-          the key conditions that determine when it occurs [<a href="https://arxiv.org/abs/2609.23260">Arxiv</a>].
+          the key conditions that determine when it occurs [<a href="https://arxiv.org/abs/2609.23260">arXiv</a>].
           Together, these works seek to explain not only whether a learning approach works, but fundamentally why it works.
         </p>
-      </td>
-    </tr>
-  </table>
+      </section>
+    </main>
+  </div>
 </body>
 
 </html>

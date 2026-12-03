@@ -12,68 +12,82 @@
   </script>
 
   <meta charset="utf-8" />
-  <title>Zhe Li</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Publications | Zhe Li</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500&amp;family=Lato:ital,wght@0,400;0,700;1,400&amp;display=swap" />
   <link rel="stylesheet" href="assets/css/style.css" />
   <script defer src="assets/js/site.js"></script>
 </head>
 
 <body>
-  <table id="tlayout">
-    <tr>
-      <td id="layout-menu">
-        <div class="menu-category">Zhe Li</div>
-        <div class="menu-item"><a href="index.html">Home</a></div>
-        <div class="menu-item"><a href="publications.html" class="current">Publication</a></div>
-        <div class="menu-item"><a href="research.html">Research</a></div>
-        <div class="menu-item"><a href="services.html">Service</a></div>
-        <div class="menu-item"><a href="awards.html">Award</a></div>
-      </td>
+  <div class="page-wrap">
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Main navigation">
+        <a href="index.html">About</a>
+        <a href="publications.html" class="current">Publications</a>
+        <a href="research.html">Research</a>
+        <a href="services.html">Services</a>
+        <a href="awards.html">Awards</a>
+      </nav>
+    </header>
 
-      <td id="layout-content">
-        <div id="toptitle">
-          <h1>Publications</h1>
-        </div>
+    <main>
+      <h1 class="page-heading">Publications</h1>
+      <p class="page-intro">
+        For an up-to-date list of publications, please also refer to
+        <a href="https://scholar.google.com/citations?user=lGXOg-8AAAAJ&amp;hl=en&amp;oi=ao" target="_blank" rel="noopener noreferrer">Google Scholar</a>.
+      </p>
 
-        <svg class="icon-sprite" aria-hidden="true">
-          <symbol id="github-icon" viewBox="0 0 16 16">
-            <path d="M8 0C3.58 0 0 3.58 0 8a8 8 0 0 0 5.47 7.59c.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8Z" />
-          </symbol>
+      <div class="pub-filters" role="group" aria-label="Filter publications by category">
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (14)</button>
+        <button type="button" class="filter-btn" data-filter="preprints" aria-pressed="false">Preprints (2)</button>
+        <button type="button" class="filter-btn" data-filter="conferences" aria-pressed="false">Conferences (8)</button>
+        <button type="button" class="filter-btn" data-filter="journals" aria-pressed="false">Journals (2)</button>
+        <button type="button" class="filter-btn" data-filter="workshops" aria-pressed="false">Workshops (2)</button>
+      </div>
 
-          <symbol id="arxiv-icon" viewBox="0 0 40 16">
-            <text x="0" y="12" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="currentColor">ar</text>
-            <line x1="15" y1="1" x2="27" y2="15" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" />
-            <line x1="17" y1="15" x2="29" y2="1" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" />
-            <text x="28" y="12" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="currentColor">iv</text>
-          </symbol>
-
-          <symbol id="workshop-icon" viewBox="0 0 18 18">
-            <path d="M4 1.5h6.5L14.5 5v11.5H4zM10.5 1.5V5h4" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linejoin="round" />
-            <text x="9" y="12.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="7" font-weight="bold" fill="currentColor">W</text>
-          </symbol>
-        </svg>
-
+      <section class="pub-section" data-category="preprints">
         <h2>Preprints and Submitted Papers</h2>
         <ol class="preprint-papers">
           <li>
-            <p>
+            <div class="pub-title">
               <a href="https://arxiv.org/abs/2609.23260">
                 Why Ghost Outputs Teach: A Kernel-Based Understanding of Subliminal Learning
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying, Chaosheng Dong, and Haibo Yang.<br />
-              <i>Under Review.</i>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2609.23260" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
               </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying, Chaosheng Dong, and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <span class="venue-badge">Under Review</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://arxiv.org/abs/2609.23260">arXiv</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@article{li2026ghost,
+  title   = {Why Ghost Outputs Teach: A Kernel-Based Understanding of Subliminal Learning},
+  author  = {Li, Zhe and Ying, Bicheng and Dong, Chaosheng and Yang, Haibo},
+  journal = {arXiv preprint arXiv:2609.23260},
+  year    = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
+            <div class="pub-title">
               <a href="https://arxiv.org/abs/2610.32215">
                 Democratizing LLM Training with the Edge: Challenges, Systems, and the Road Ahead
-              </a><br />
+              </a>
+            </div>
+            <div class="pub-authors">
               <a href="https://ziyueluocs.github.io/" class="normal-link">Ziyue Luo</a>,
               Jiaxuan Cai,
               Cedric Le Denmat,
@@ -83,7 +97,7 @@
               Qinhang Wu,
               Jifan Zhang,
               Sungjae Lee,
-              <u>Zhe Li</u>,
+              <strong class="author-self">Zhe Li</strong>,
               Peiwen Qiu,
               Siddharth Shah,
               Rishabh Sharma,
@@ -91,12 +105,12 @@
               Yinglun Xia,
               Xue Zheng,
               Zidong Liu,
-              <a href="https://scholar.google.com/citations?user=LuF6KX4AAAAJ&hl=en" class="normal-link">Bicheng Ying</a>,
+              <a href="https://scholar.google.com/citations?user=LuF6KX4AAAAJ&amp;hl=en" class="normal-link">Bicheng Ying</a>,
               <a href="https://genesys-lab.org/" class="normal-link">Kaushik Chowdhury</a>,
               <a href="https://www.andrew.cmu.edu/user/gaurij/" class="normal-link">Gauri Joshi</a>,
               <a href="https://sites.google.com/view/yingbinliang/home" class="normal-link">Yingbin Liang</a>,
-              <a href="https://scholar.google.com/citations?hl=en&user=fn13u8IAAAAJ&view_op=list_works&sortby=pubdate" class="normal-link">Rob Nowak</a>,
-              <a href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&hl=en" class="normal-link">Srini Parthasarathy</a>,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=fn13u8IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="normal-link">Rob Nowak</a>,
+              <a href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&amp;hl=en" class="normal-link">Srini Parthasarathy</a>,
               Saurav Prakash,
               Balaraman Ravindran,
               Sanjay Shakkottai,
@@ -104,291 +118,496 @@
               Sundar Srinivasan,
               <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>,
               <a href="https://aylinyener.github.io/" class="normal-link">Aylin Yener</a>, and
-              <a href="https://kevinliu-osu.github.io/" class="normal-link">Jia Liu</a>.<br />
-              <i>Preprint.</i>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2610.32215" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a><br />
-              A earlier version "<a href="https://openreview.net/forum?id=pezODLJ0Fc&referrer=%5Bthe%20profile%20of%20Zhe%20Li%5D(%2Fprofile%3Fid%3D~Zhe_Li22)">Democratizing LLM Training Across Geo-Distributed Heterogeneous Compute: A Systems Position and Roadmap</a>" has been accepted to <i>NeurIPS Workshop on Collaborative, Open, and DECentralized training of Foundation Models (CODEC-FM)</i> 2026.<br />
-              A shorter version "<a href="https://dl-acm-org.ezproxy.rit.edu/doi/10.1145/3789240.3828748">Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites</a>" has been accpeted to <i>SIGCOMM Workshop on Networks for AI Computing (NAIC)</i> 2026.<br />
-            </p>
+              <a href="https://kevinliu-osu.github.io/" class="normal-link">Jia Liu</a>.
+            </div>
+            <div class="pub-venue">
+              <span class="venue-badge">Preprint</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://arxiv.org/abs/2610.32215">arXiv</a>
+              <a class="action-btn" href="https://openreview.net/forum?id=pezODLJ0Fc">CODEC-FM @ NeurIPS'26</a>
+              <a class="action-btn" href="https://dl.acm.org/doi/10.1145/3789240.3828748">NAIC @ SIGCOMM'26</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="pub-note">
+              An earlier version "<a href="https://openreview.net/forum?id=pezODLJ0Fc">Democratizing LLM Training Across Geo-Distributed Heterogeneous Compute: A Systems Position and Roadmap</a>" has been accepted to <i>NeurIPS Workshop on Collaborative, Open, and DECentralized training of Foundation Models (CODEC-FM)</i> 2026.<br />
+              A shorter version "<a href="https://dl.acm.org/doi/10.1145/3789240.3828748">Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites</a>" has been accepted to <i>SIGCOMM Workshop on Networks for AI Computing (NAIC)</i> 2026.
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@article{luo2026democratizing,
+  title   = {Democratizing LLM Training with the Edge: Challenges, Systems, and the Road Ahead},
+  author  = {Luo, Ziyue and Cai, Jiaxuan and Le Denmat, Cedric and Nair, Srijith and Nourzad, Fatemeh and Sudha, Rohith Krishnan and Wu, Qinhang and Zhang, Jifan and Lee, Sungjae and Li, Zhe and Qiu, Peiwen and Shah, Siddharth and Sharma, Rishabh and Srinivasan, Sundararajan and Xia, Yinglun and Zheng, Xue and Liu, Zidong and Ying, Bicheng and Chowdhury, Kaushik and Joshi, Gauri and Liang, Yingbin and Nowak, Rob and Parthasarathy, Srini and Prakash, Saurav and Ravindran, Balaraman and Shakkottai, Sanjay and Shroff, Ness B. and Srinivasan, Sundar and Yang, Haibo and Yener, Aylin and Liu, Jia},
+  journal = {arXiv preprint arXiv:2610.32215},
+  year    = {2026}
+}</pre>
+            </div>
           </li>
         </ol>
+      </section>
 
+      <section class="pub-section" data-category="conferences">
         <h2>Conference Papers</h2>
         <ol class="conference-papers">
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=UTIylOfVUb">
                 Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying,
-              <a href="https://scholar.google.com/citations?hl=en&user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
-              and Haibo Yang.<br />
-              <i>International Conference on Machine Learning (<b>ICML</b>)</i>, 2026.
-              (acceptance rate: 26.6%)
-              <a class="github-link" href="https://github.com/RogerRogerUSC/ZO-Learning-Dynamics" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
               </a>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2605.03373" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a>
-              <a class="workshop-link" href="https://openreview.net/forum?id=CblhaFyAcO&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FWorkshop%2FSci4DL%2FAuthors%23your-submissions)" aria-label="Sci4DL@ICLR'26" title="Sci4DL@ICLR'26">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#workshop-icon"></use>
-                </svg>
-              </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
+              and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://icml.cc/Conferences/2026" target="_blank" rel="noopener noreferrer" title="International Conference on Machine Learning, 2026">ICML 2026</a>
+              <span class="pub-meta">(acceptance rate: 26.6%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=UTIylOfVUb">Paper</a>
+              <a class="action-btn" href="https://arxiv.org/abs/2605.03373">arXiv</a>
+              <a class="action-btn" href="https://github.com/RogerRogerUSC/ZO-Learning-Dynamics">Code</a>
+              <a class="action-btn" href="https://openreview.net/forum?id=CblhaFyAcO">Workshop (Sci4DL@ICLR'26)</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2026learning,
+  title     = {Learning Dynamics of Zeroth-Order Optimization: A Kernel Perspective},
+  author    = {Li, Zhe and Ying, Bicheng and Liu, Zidong and Yang, Haibo},
+  booktitle = {International Conference on Machine Learning (ICML)},
+  year      = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://arxiv.org/abs/2601.10940">HOSL: Hybrid-Order Split Learning for Memory-Constrained Edge Training</a><br />
-              Aakriti Lnu, <u>Zhe Li</u>, Dandan Liang, Chao Huang, Rui Li, and Haibo Yang.<br />
-              <i>International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks (<b>WiOpt</b>)</i>, 2026.
-              <a class="arxiv-link" href="https://arxiv.org/abs/2601.10940" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
+            <div class="pub-title">
+              <a href="https://arxiv.org/abs/2601.10940">
+                HOSL: Hybrid-Order Split Learning for Memory-Constrained Edge Training
               </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              Aakriti Lnu, <strong class="author-self">Zhe Li</strong>, Dandan Liang, Chao Huang, Rui Li, and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://wiopt2026.github.io/" target="_blank" rel="noopener noreferrer" title="International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks, 2026">WiOpt 2026</a>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://arxiv.org/abs/2601.10940">arXiv</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{lnu2026hosl,
+  title     = {HOSL: Hybrid-Order Split Learning for Memory-Constrained Edge Training},
+  author    = {Lnu, Aakriti and Li, Zhe and Liang, Dandan and Huang, Chao and Li, Rui and Yang, Haibo},
+  booktitle = {International Symposium on Modeling and Optimization in Mobile, Ad hoc, and Wireless Networks (WiOpt)},
+  year      = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=lJqssVKeR7&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=lJqssVKeR7">
                 Converge Faster, Talk Less: Hessian-Informed Federated Zeroth-Order Optimization
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying,
-              <a href="https://scholar.google.com/citations?hl=en&user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
-              Chaosheng Dong, and Haibo Yang.<br />
-              <i>International Conference on Learning Representations (<b>ICLR</b>)</i>, 2026.
-              (acceptance rate: 28%)
-              <a class="github-link" href="https://github.com/ZidongLiu/DeComFL" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
               </a>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2506.02370" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a>
-              <a class="workshop-link" href="https://openreview.net/pdf?id=VjqhxKLBfr" aria-label="OPT'25@NeurIPS'25" title="OPT'25@NeurIPS'25">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#workshop-icon"></use>
-                </svg>
-              </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
+              Chaosheng Dong, and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://iclr.cc/Conferences/2026" target="_blank" rel="noopener noreferrer" title="International Conference on Learning Representations, 2026">ICLR 2026</a>
+              <span class="pub-meta">(acceptance rate: 28%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=lJqssVKeR7">Paper</a>
+              <a class="action-btn" href="https://arxiv.org/abs/2506.02370">arXiv</a>
+              <a class="action-btn" href="https://github.com/ZidongLiu/DeComFL">Code</a>
+              <a class="action-btn" href="https://openreview.net/pdf?id=VjqhxKLBfr">Workshop (OPT'25@NeurIPS'25)</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2026converge,
+  title     = {Converge Faster, Talk Less: Hessian-Informed Federated Zeroth-Order Optimization},
+  author    = {Li, Zhe and Ying, Bicheng and Liu, Zidong and Dong, Chaosheng and Yang, Haibo},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/document/11443933">
+            <div class="pub-title">
+              <a href="https://ieeexplore.ieee.org/document/11443933">
                 Achieving Extremely Low Communication Overhead in Federated Learning via Zeroth-Order SignSGD
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying, Dandan Liang,
-              <a href="https://scholar.google.com/citations?hl=en&user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
-              <a href="https://scholar.google.com/citations?hl=en&user=AHx53ngAAAAJ&view_op=list_works&sortby=pubdate" class="normal-link">Rui Li</a>,
-              and Haibo Yang.<br />
-              <i>Asilomar Conference on Signals, Systems, and Computers</i>, 2025. (Invited Paper)
-            </p>
+              </a>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying, Dandan Liang,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=AHx53ngAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="normal-link">Rui Li</a>,
+              and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://www.cmsworkshops.com/Asilomar2025/" target="_blank" rel="noopener noreferrer" title="Asilomar Conference on Signals, Systems, and Computers, 2025">Asilomar 2025</a>
+              <span class="pub-meta">(Invited Paper)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://ieeexplore.ieee.org/document/11443933">Paper</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2025achieving,
+  title     = {Achieving Extremely Low Communication Overhead in Federated Learning via Zeroth-Order SignSGD},
+  author    = {Li, Zhe and Ying, Bicheng and Liang, Dandan and Liu, Zidong and Li, Rui and Yang, Haibo},
+  booktitle = {Asilomar Conference on Signals, Systems, and Computers},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=TeocEZCWnr&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2025%2FConference%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=TeocEZCWnr">
                 Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable
-              </a><br />
-              Bicheng Ying, <u>Zhe Li</u>, and Haibo Yang.<br />
-              <i>Advances in Neural Information Processing Systems (<b>NeurIPS</b>)</i>, 2025.
-              (acceptance rate: 24.52%)
-              <a class="github-link" href="https://github.com/BichengYing/FedASL" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
               </a>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2503.20117" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              Bicheng Ying, <strong class="author-self">Zhe Li</strong>, and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://neurips.cc/Conferences/2025" target="_blank" rel="noopener noreferrer" title="Advances in Neural Information Processing Systems, 2025">NeurIPS 2025</a>
+              <span class="pub-meta">(acceptance rate: 24.52%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=TeocEZCWnr">Paper</a>
+              <a class="action-btn" href="https://arxiv.org/abs/2503.20117">arXiv</a>
+              <a class="action-btn" href="https://github.com/BichengYing/FedASL">Code</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{ying2025exact,
+  title     = {Exact and Linear Convergence for Federated Learning under Arbitrary Client Participation is Attainable},
+  author    = {Ying, Bicheng and Li, Zhe and Yang, Haibo},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=MOAmJKj2Uc&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2025%2FConference%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=MOAmJKj2Uc">
                 Towards Straggler-Resilient Split Federated Learning: An Unbalanced Update Approach
-              </a><br />
-              Dandan Liang, Jianing Zhang, Evan Chen, <u>Zhe Li</u>,
-              <a href="https://scholar.google.com/citations?hl=en&user=AHx53ngAAAAJ&view_op=list_works&sortby=pubdate" class="normal-link">Rui Li</a>,
-              and Haibo Yang.<br />
-              <i>Advances in Neural Information Processing Systems (<b>NeurIPS</b>)</i>, 2025.
-              (acceptance rate: 24.52%)
-              <a class="github-link" href="https://github.com/Johnny-Zip/MU-SplitFed" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
               </a>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2510.21155" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              Dandan Liang, Jianing Zhang, Evan Chen, <strong class="author-self">Zhe Li</strong>,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=AHx53ngAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="normal-link">Rui Li</a>,
+              and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://neurips.cc/Conferences/2025" target="_blank" rel="noopener noreferrer" title="Advances in Neural Information Processing Systems, 2025">NeurIPS 2025</a>
+              <span class="pub-meta">(acceptance rate: 24.52%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=MOAmJKj2Uc">Paper</a>
+              <a class="action-btn" href="https://arxiv.org/abs/2510.21155">arXiv</a>
+              <a class="action-btn" href="https://github.com/Johnny-Zip/MU-SplitFed">Code</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{liang2025towards,
+  title     = {Towards Straggler-Resilient Split Federated Learning: An Unbalanced Update Approach},
+  author    = {Liang, Dandan and Zhang, Jianing and Chen, Evan and Li, Zhe and Li, Rui and Yang, Haibo},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS)},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
+            <div class="pub-title">
               <a href="https://www.ijcai.org/proceedings/2025/0628.pdf">
                 FAST: A Lightweight Mechanism Unleashing Arbitrary Client Participation in Federated Learning
-              </a><br />
-              <u>Zhe Li</u>, Seyedsina Nabavirazavi, Bicheng Ying,
-              <a href="https://scholar.google.com/citations?user=eNONM8AAAAAJ&hl=en" class="normal-link">Sitharama Iyengar</a>,
-              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.<br />
-              <i>International Joint Conference on Artificial Intelligence (<b>IJCAI</b>)</i>, 2025.
-              (acceptance rate: 19.3%)
-              <a class="github-link" href="https://github.com/RogerRogerUSC/FAST" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
               </a>
-            </p>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Seyedsina Nabavirazavi, Bicheng Ying,
+              <a href="https://scholar.google.com/citations?user=eNONM8AAAAAJ&amp;hl=en" class="normal-link">Sitharama Iyengar</a>,
+              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://2025.ijcai.org/" target="_blank" rel="noopener noreferrer" title="International Joint Conference on Artificial Intelligence, 2025">IJCAI 2025</a>
+              <span class="pub-meta">(acceptance rate: 19.3%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://www.ijcai.org/proceedings/2025/0628.pdf">Paper</a>
+              <a class="action-btn" href="https://github.com/RogerRogerUSC/FAST">Code</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2025fast,
+  title     = {FAST: A Lightweight Mechanism Unleashing Arbitrary Client Participation in Federated Learning},
+  author    = {Li, Zhe and Nabavirazavi, Seyedsina and Ying, Bicheng and Iyengar, Sitharama and Yang, Haibo},
+  booktitle = {International Joint Conference on Artificial Intelligence (IJCAI)},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
+            <div class="pub-title">
               <a href="https://openreview.net/forum?id=omrLHFzC37">
                 Achieving Dimension-Free Communication in Federated Learning via Zeroth-Order Optimization
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying,
-              <a href="https://scholar.google.com/citations?hl=en&user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
+              </a>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
               <a href="https://chaoshengdong.github.io/" class="normal-link">Chaosheng Dong</a>, and
-              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.<br />
-              <i>International Conference on Learning Representations (<b>ICLR</b>)</i>, 2025.
-              (acceptance rate: 32.08%)
-              <a class="github-link" href="https://github.com/ZidongLiu/DeComFL" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
-              </a>
-              <a class="arxiv-link" href="https://arxiv.org/abs/2405.15861" aria-label="arXiv" title="arXiv">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#arxiv-icon"></use>
-                </svg>
-              </a>
-              <a class="workshop-link" href="https://openreview.net/forum?id=Vy9ltlTXXd" aria-label="FL@FM-NeurIPS'24" title="FL@FM-NeurIPS'24">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#workshop-icon"></use>
-                </svg>
-              </a>
-            </p>
+              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://iclr.cc/Conferences/2025" target="_blank" rel="noopener noreferrer" title="International Conference on Learning Representations, 2025">ICLR 2025</a>
+              <span class="pub-meta">(acceptance rate: 32.08%)</span>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=omrLHFzC37">Paper</a>
+              <a class="action-btn" href="https://arxiv.org/abs/2405.15861">arXiv</a>
+              <a class="action-btn" href="https://github.com/ZidongLiu/DeComFL">Code</a>
+              <a class="action-btn" href="https://openreview.net/forum?id=Vy9ltlTXXd">Workshop (FL@FM-NeurIPS'24)</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2025decomfl,
+  title     = {Achieving Dimension-Free Communication in Federated Learning via Zeroth-Order Optimization},
+  author    = {Li, Zhe and Ying, Bicheng and Liu, Zidong and Dong, Chaosheng and Yang, Haibo},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025}
+}</pre>
+            </div>
           </li>
         </ol>
+      </section>
 
+      <section class="pub-section" data-category="journals">
         <h2>Journal Papers</h2>
         <ol class="journal-papers">
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=9wpm4fbBJI&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=9wpm4fbBJI">
                 Efficient Fine-Tuning of Large Language Models with Zeroth-Order Model Parallelism
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying,
-              <a href="https://scholar.google.com/citations?hl=en&user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
-              Julie Huang, and Haibo Yang.<br />
-              <i>Transactions on Machine Learning Research (<b>TMLR</b>)</i>, 2026.
-            </p>
+              </a>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=e-C7H08AAAAJ" class="normal-link">Zidong Liu</a>,
+              Julie Huang, and Haibo Yang.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://jmlr.org/tmlr/" target="_blank" rel="noopener noreferrer" title="Transactions on Machine Learning Research, 2026">TMLR 2026</a>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=9wpm4fbBJI">Paper</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@article{li2026efficient,
+  title   = {Efficient Fine-Tuning of Large Language Models with Zeroth-Order Model Parallelism},
+  author  = {Li, Zhe and Ying, Bicheng and Liu, Zidong and Huang, Julie and Yang, Haibo},
+  journal = {Transactions on Machine Learning Research (TMLR)},
+  year    = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/document/11203817">
+            <div class="pub-title">
+              <a href="https://ieeexplore.ieee.org/document/11203817">
                 Exploring LLMs' Potential for Privacy Leakage Detection in Android App Logs: An Empirical Study
-              </a><br />
-              <a href="https://scholar.google.com/citations?user=pWxxfD8AAAAJ&hl=en" class="normal-link">Zhiyuan Chen</a>,
+              </a>
+            </div>
+            <div class="pub-authors">
+              <a href="https://scholar.google.com/citations?user=pWxxfD8AAAAJ&amp;hl=en" class="normal-link">Zhiyuan Chen</a>,
               Vanessa Nava-Camal,
               Tiash Roy,
-              <u>Zhe Li</u>,
+              <strong class="author-self">Zhe Li</strong>,
               <a href="https://yiming-tang-cs.github.io/" class="normal-link">Yiming Tang</a>,
               <a href="https://xuelingz.github.io/" class="normal-link">Xueling Zhang</a>,
-              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.<br />
-              <i>IEEE Software</i>, 2026.
-              <a class="github-link" href="https://github.com/SEDA-RIT/LLM_PrivacyLeakage" aria-label="Code" title="Code">
-                <svg class="icon" aria-hidden="true" focusable="false">
-                  <use href="#github-icon"></use>
-                </svg>
-              </a>
-            </p>
+              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://www.computer.org/csdl/magazine/so" target="_blank" rel="noopener noreferrer" title="IEEE Software, 2026">IEEE Software 2026</a>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://ieeexplore.ieee.org/document/11203817">Paper</a>
+              <a class="action-btn" href="https://github.com/SEDA-RIT/LLM_PrivacyLeakage">Code</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@article{chen2026exploring,
+  title   = {Exploring LLMs' Potential for Privacy Leakage Detection in Android App Logs: An Empirical Study},
+  author  = {Chen, Zhiyuan and Nava-Camal, Vanessa and Roy, Tiash and Li, Zhe and Tang, Yiming and Zhang, Xueling and Yang, Haibo},
+  journal = {IEEE Software},
+  year    = {2026}
+}</pre>
+            </div>
           </li>
         </ol>
+      </section>
 
+      <section class="pub-section" data-category="workshops">
         <h2>Workshop Papers</h2>
         <ol class="workshop-papers">
           <!--
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=pezODLJ0Fc&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2026%2FWorkshop%2FCODEC-FM%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=pezODLJ0Fc">
                 Democratizing LLM Training Across Geo-Distributed Heterogeneous Compute: A Systems Position and Roadmap
-              </a><br />
+              </a>
+            </div>
+            <div class="pub-authors">
               <a href="https://ziyueluocs.github.io/" class="normal-link">Ziyue Luo</a>, Jiaxuan Cai,
               Cedric Le Denmat,
               <a href="https://srijith1996.github.io/" class="normal-link">Srijith Nair</a>,
               <a href="https://atinourzad.github.io/" class="normal-link">Fatemeh Nourzad</a>,
-              Rohith Krishnan Sudha, Qinhang Wu, Jifan Zhang, Sungjae Lee, <u>Zhe Li</u>,
+              Rohith Krishnan Sudha, Qinhang Wu, Jifan Zhang, Sungjae Lee, <strong class="author-self">Zhe Li</strong>,
               Peiwen Qiu, Siddharth Shah, Rishabh Sharma, Sundararajan Srinivasan, Yinglun Xia,
               Xue Zheng, Zidong Liu,
-              <a href="https://scholar.google.com/citations?user=LuF6KX4AAAAJ&hl=en" class="normal-link">Bicheng Ying</a>,
+              <a href="https://scholar.google.com/citations?user=LuF6KX4AAAAJ&amp;hl=en" class="normal-link">Bicheng Ying</a>,
               <a href="https://genesys-lab.org/" class="normal-link">Kaushik Chowdhury</a>,
               <a href="https://www.andrew.cmu.edu/user/gaurij/" class="normal-link">Gauri Joshi</a>,
               <a href="https://sites.google.com/view/yingbinliang/home" class="normal-link">Yingbin Liang</a>,
-              <a href="https://scholar.google.com/citations?hl=en&user=fn13u8IAAAAJ&view_op=list_works&sortby=pubdate" class="normal-link">Rob Nowak</a>,
-              <a href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&hl=en" class="normal-link">Srini Parthasarathy</a>,
+              <a href="https://scholar.google.com/citations?hl=en&amp;user=fn13u8IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="normal-link">Rob Nowak</a>,
+              <a href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&amp;hl=en" class="normal-link">Srini Parthasarathy</a>,
               Saurav Prakash, Balaraman Ravindran, Sanjay Shakkottai,
               <a href="https://u.osu.edu/shroff-11/" class="normal-link">Ness B. Shroff</a>,
               Sundar Srinivasan,
               <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>,
               <a href="https://aylinyener.github.io/" class="normal-link">Aylin Yener</a>, and
-              <a href="https://kevinliu-osu.github.io/" class="normal-link">Jia Liu</a>.<br />
+              <a href="https://kevinliu-osu.github.io/" class="normal-link">Jia Liu</a>.
+            </div>
+            <div class="pub-venue">
               <i>NeurIPS Workshop on Collaborative, Open, and DECentralized training of Foundation Models (CODEC-FM)</i>, 2026.<br />
               A shorter version
-              "<a href="https://dl-acm-org.ezproxy.rit.edu/doi/10.1145/3789240.3828748">Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites</a>"
+              "<a href="https://dl.acm.org/doi/10.1145/3789240.3828748">Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites</a>"
               has been published at <i>SIGCOMM Workshop on Networks for AI Computing (NAIC)</i> 2026.
-            </p>
+            </div>
           </li>
           -->
 
           <li>
-            <p>
-              <a href="">
+            <div class="pub-title">
+              <a href="https://arxiv.org/abs/2609.23260">
                 Why Ghost Outputs Teach: Towards a Mechanistic Understanding of Subliminal Learning
-              </a><br />
-              <u>Zhe Li</u>, Bicheng Ying, Chaosheng Dong,
-              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.<br />
-              <i>NeurIPS Workshop on Interpretability as a Science (InterpScience)</i>, 2026.
-            </p>
+              </a>
+            </div>
+            <div class="pub-authors">
+              <strong class="author-self">Zhe Li</strong>, Bicheng Ying, Chaosheng Dong,
+              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://interpscience.github.io/" target="_blank" rel="noopener noreferrer" title="NeurIPS Workshop on Interpretability as a Science, 2026">InterpScience @ NeurIPS 2026</a>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://arxiv.org/abs/2609.23260">arXiv</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{li2026ghostworkshop,
+  title     = {Why Ghost Outputs Teach: Towards a Mechanistic Understanding of Subliminal Learning},
+  author    = {Li, Zhe and Ying, Bicheng and Dong, Chaosheng and Yang, Haibo},
+  booktitle = {NeurIPS Workshop on Interpretability as a Science (InterpScience)},
+  year      = {2026}
+}</pre>
+            </div>
           </li>
 
           <li>
-            <p>
-              <a href="https://openreview.net/forum?id=zazsHl7Tdo&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2026%2FWorkshop%2FSaTQuML%2FAuthors%23your-submissions)">
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=zazsHl7Tdo">
                 SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits
-              </a><br />
-              Yujia Cai, <u>Zhe Li</u>, Chaowen Guan,
-              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.<br />
-              <i>NeurIPS Workshop on Secure and Trustworthy Quantum Machine Learning (SaTQuML)</i>, 2026.
-            </p>
+              </a>
+            </div>
+            <div class="pub-authors">
+              Yujia Cai, <strong class="author-self">Zhe Li</strong>, Chaowen Guan,
+              and <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-venue">
+              <a class="venue-badge" href="https://satquml.github.io/" target="_blank" rel="noopener noreferrer" title="NeurIPS Workshop on Secure and Trustworthy Quantum Machine Learning, 2026">SaTQuML @ NeurIPS 2026</a>
+            </div>
+            <div class="pub-actions">
+              <a class="action-btn" href="https://openreview.net/forum?id=zazsHl7Tdo">Paper</a>
+              <button type="button" class="action-btn bibtex-toggle-btn" aria-expanded="false">BibTeX</button>
+            </div>
+            <div class="bibtex-box">
+              <div class="bibtex-header">
+                <span>BibTeX</span>
+                <button type="button" class="copy-btn bibtex-copy-btn">Copy</button>
+              </div>
+              <pre class="bibtex-code">@inproceedings{cai2026sgiq,
+  title     = {SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits},
+  author    = {Cai, Yujia and Li, Zhe and Guan, Chaowen and Yang, Haibo},
+  booktitle = {NeurIPS Workshop on Secure and Trustworthy Quantum Machine Learning (SaTQuML)},
+  year      = {2026}
+}</pre>
+            </div>
           </li>
         </ol>
-      </td>
-    </tr>
-  </table>
+      </section>
+    </main>
+  </div>
 </body>
 
 </html>

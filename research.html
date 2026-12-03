@@ -1,272 +1,140 @@
-<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
-  "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd">
-<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en">
-<head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YGX8DWHW6V"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
+<!DOCTYPE html>
+<html lang="en">
 
-  gtag('config', 'G-YGX8DWHW6V');
-</script>
-<meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
-<meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="assets/css/style.css" type="text/css" />
-<title>Zhe Li</title>
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-YGX8DWHW6V"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', 'G-YGX8DWHW6V');
+  </script>
+
+  <meta charset="utf-8" />
+  <title>Zhe Li</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script defer src="assets/js/site.js"></script>
 </head>
 
 <body>
-<table summary="Table for page layout." id="tlayout">
-<tr valign="top">
+  <table id="tlayout">
+    <tr>
+      <td id="layout-menu">
+        <div class="menu-category">Zhe Li</div>
+        <div class="menu-item"><a href="index.html">Home</a></div>
+        <div class="menu-item"><a href="publications.html">Publication</a></div>
+        <div class="menu-item"><a href="research.html" class="current">Research</a></div>
+        <div class="menu-item"><a href="services.html">Service</a></div>
+        <div class="menu-item"><a href="awards.html">Award</a></div>
+      </td>
 
-<td id="layout-menu">
-<div class="menu-category">Zhe Li</div>
-<div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="publications.html">Publication</a></div>
-<div class="menu-item"><a href="research.html" class="current">Research</a></div>
-<div class="menu-item"><a href="services.html">Service</a></div>
-<div class="menu-item"><a href="awards.html">Award</a></div>
-</td>
+      <td id="layout-content">
+        <div id="toptitle">
+          <h1>Research Projects</h1>
+        </div>
 
-<td id="layout-content">
+        <h2>Project I: Zeroth-Order Optimization</h2>
 
-<div id="toptitle">
-<h1>Research Projects</h1>
-</div>
+        <h3>Understanding Learning Dynamics of Zeroth-Order Optimiztaion</h3>
+        <div class="pdf-figure" data-pdf-src="assets/figures/zo-learning-dynamics.pdf" data-pdf-scale="3">
+          <p class="pdf-figure-status">Loading figure...</p>
+        </div>
+        <p>
+          Despite the growing success of zeroth-order (ZO) optimization in large-scale learning, a fundamental question
+          remains: <b>why can ZO work effectively for models with billions of parameters?</b>
+          Classical convergence analyses often predict a strong dependence on parameter dimension, but
+          provide limited insight into how ZO actually learns. In our <b>ZO Learning Dynamics</b>
+          [<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>],
+          we study ZO optimization from a kernel perspective and show that its learning dynamics are
+          governed by a randomly projected empirical Neural Tangent Kernel.
+          Leveraging the <b>Johnson-Lindenstrauss lemma</b>, we show that this random projection can
+          preserve the first-order kernel structure with sufficiently many perturbations, and that the
+          approximation quality depends primarily on the number of perturbations and the output dimension,
+          rather than the massive parameter dimension. This provides a new explanation for why ZO
+          optimization can remain effective even for highly overparameterized models.
+        </p>
 
+        <h3>Zeroth-Order Optimization for Federated LLM Fine-Tuning</h3>
+        <p>
+          Scaling federated learning (FL) to LLMs is fundamentally constrained by the cost of communicating
+          high-dimensional model updates. To achieve <span class="text-highlight">dimension-free communication</span> in FL, we first address this challenge with <b>DeComFL</b>
+          [<a href="https://openreview.net/forum?id=omrLHFzC37">ICLR 2025</a>], which exploits the compact
+          structure of ZO updates: each gradient scalar paired with a random seed used to generate
+          and reconstruct the corresponding perturbation vector.
+          Building on this principle, we further develop <b>HiSo</b>
+          [<a href="https://openreview.net/forum?id=lJqssVKeR7&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICLR 2026</a>]
+          to overcome the slow convergence of conventional ZO methods through Hessian-informed optimization,
+          and <b>ZO-SignSGD</b> [<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/document/11443933">Asilomar 2025</a>]
+          to improve communication efficiency and Byzantine robustness through sign-based updates.
+          Together, these methods establish ZO optimization as a new communication
+          primitive for scalable, efficient, and robust FL.
+        </p>
 
-<style>
-.normal-link {
-  color: inherit;
-  text-decoration: none;
-}
-</style>
+        <h3>Zeroth-Order Optimization for Resource-Constrained Training</h3>
+        <p>
+          Training LLMs across resource-constrained devices is fundamentally limited by memory,
+          communication, and system heterogeneity. We first address these challenges with <b>MU-SplitFed</b>
+          [<a href="https://openreview.net/forum?id=MOAmJKj2Uc&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2025%2FConference%2FAuthors%23your-submissions)">NeurIPS 2025</a>],
+          which combines ZO optimization with unbalanced server-client updates to reduce communication
+          rounds and mitigate straggler-induced latency in split federated learning. Building on the
+          potential of ZO for resource-constrained training, we develop <b>HOSL</b>
+          [<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/abstract/document/11568241?casa_token=6jvuUacC4HYAAAAA:h32CDnKJ1ba9rtTLxd2oNf-SiahOXOPDzaKidbI8DDYB51aOKZFoY8_59MmXmacY2I2vSLuHdA">WiOpt 2026</a>],
+          a hybrid-order framework that combines memory-efficient ZO optimization on constrained clients
+          with first-order optimization on powerful servers. We further extend ZO to model-parallel
+          LLM fine-tuning with <b>SparQ</b>
+          [<a href="https://openreview.net/forum?id=9wpm4fbBJI&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)">TMLR 2026</a>],
+          which integrates ZO optimization with activation sparsity to jointly reduce memory and
+          communication overhead. Together, these methods demonstrate how ZO optimization can enable
+          scalable training across heterogeneous and resource-constrained computing environments.
+        </p>
 
+        <h2>Project II: Federated Learning</h2>
 
-<!-- ====================================================== -->
-<!-- Research Projects                                      -->
-<!-- ====================================================== -->
+        <h3>Federated Learning under Arbitrary Client Participation</h3>
+        <div class="pdf-figure" data-pdf-src="assets/figures/focus.pdf" data-pdf-scale="8">
+          <p class="pdf-figure-status">Loading figure...</p>
+        </div>
+        <p>
+          FL in practice often operates with only a subset of clients participating in
+          each communication round. When client availability is heterogeneous and unpredictable, such
+          arbitrary client participation can introduce persistent optimization bias and prevent
+          conventional FL methods from converging to the desired global solution.
+          We address this challenge with <b>FAST</b> [<a href="https://www.ijcai.org/proceedings/2025/0628.pdf">IJCAI 2025</a>],
+          a lightweight mechanism for FL under arbitrary client participation. We further develop <b>FOCUS</b>
+          [<a href="https://openreview.net/forum?id=TeocEZCWnr">NeurIPS 2025</a>], which reinterprets
+          FL through the lens of <b>decentralized optimization over time-varying graphs</b>.
+          By modeling client participation, local updates, and aggregation as stochastic matrix operations,
+          FOCUS introduces a push-pull strategy that transforms participation-induced bias into delayed gradient information.
+          This perspective enables exact linear convergence under arbitrary client participation without knowing
+          or estimating client participation probabilities, and provides a principled connection between federated and decentralized optimization.
+        </p>
 
-<h2>Project I: Zeroth-Order Optimization</h2>
+        <h3>Communication-Efficient Federated Learning</h3>
+        <p>See Project I: Zeroth-Order Optimization for Federated LLM Fine-Tuning.</p>
 
-<h3>Understanding Learning Dynamics of Zeroth-Order Optimiztaion</h3>
-
-<div id="calculation-pdf"></div>
-<p id="calculation-pdf-status">Loading calculation...</p>
-
-<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
-<script type="text/javascript">
-  pdfjsLib.GlobalWorkerOptions.workerSrc =
-    "https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js";
-
-  const pdfContainer = document.getElementById("calculation-pdf");
-  const pdfStatus = document.getElementById("calculation-pdf-status");
-
-  pdfjsLib.getDocument("assets/figures/zo-learning-dynamics.pdf").promise.then(function (pdf) {
-    const pages = [];
-
-    for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
-      pages.push(pdf.getPage(pageNumber));
-    }
-
-    return Promise.all(pages).then(function (loadedPages) {
-      return Promise.all(loadedPages.map(function (page) {
-        const viewport = page.getViewport({ scale: 3 });
-        const canvas = document.createElement("canvas");
-        const context = canvas.getContext("2d");
-
-        canvas.width = viewport.width;
-        canvas.height = viewport.height;
-        canvas.style.width = "65%";
-        canvas.style.height = "auto";
-        canvas.style.display = "block";
-        canvas.style.marginBottom = "1em";
-        pdfContainer.appendChild(canvas);
-
-        return page.render({ canvasContext: context, viewport: viewport }).promise;
-      }));
-    });
-  }).then(function () {
-    pdfStatus.remove();
-  }).catch(function () {
-    pdfStatus.innerHTML = '<a href="assets/figures/zo-learning-dynamics.pdf">Open zo-learning-dynamics.pdf</a>';
-  });
-</script>
-
-<p>
-Despite the growing success of zeroth-order (ZO) optimization in large-scale learning, a fundamental question
-remains: <b>why can ZO work effectively for models with billions of parameters?</b>
-Classical convergence analyses often predict a strong dependence on parameter dimension, but
-provide limited insight into how ZO actually learns. In our <b>ZO Learning Dynamics</b>
-[<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>],
-we study ZO optimization from a kernel perspective and show that its learning dynamics are
-governed by a randomly projected empirical Neural Tangent Kernel.
-Leveraging the <b>Johnson-Lindenstrauss lemma</b>, we show that this random projection can
-preserve the first-order kernel structure with sufficiently many perturbations, and that the
-approximation quality depends primarily on the number of perturbations and the output dimension,
-rather than the massive parameter dimension. This provides a new explanation for why ZO
-optimization can remain effective even for highly overparameterized models.
-</p>
-
-<h3>Zeroth-Order Optimization for Federated LLM Fine-Tuning</h3>
-
-<p>
-Scaling federated learning (FL) to LLMs is fundamentally constrained by the cost of communicating 
-high-dimensional model updates. To achieve <span style="color: red;">dimension-free communication</span> in FL, we first address this challenge with <b>DeComFL</b> 
-[<a href="https://openreview.net/forum?id=omrLHFzC37">ICLR 2025</a>], which exploits the compact
-structure of ZO updates: each gradient scalar paired with a random seed used to generate 
-and reconstruct the corresponding perturbation vector.
-Building on this principle, we further develop <b>HiSo</b> 
-[<a href="https://openreview.net/forum?id=lJqssVKeR7&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICLR.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICLR 2026</a>] 
-to overcome the slow convergence of conventional ZO methods through Hessian-informed optimization,
-and <b>ZO-SignSGD</b> [<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/document/11443933">Asilomar 2025</a>] 
-to improve communication efficiency and Byzantine robustness through sign-based updates.
-Together, these methods establish ZO optimization as a new communication
-primitive for scalable, efficient, and robust FL.
-</p>
-
-<h3>Zeroth-Order Optimization for Resource-Constrained Training</h3>
-
-<p>
-Training LLMs across resource-constrained devices is fundamentally limited by memory,
-communication, and system heterogeneity. We first address these challenges with <b>MU-SplitFed</b>
-[<a href="https://openreview.net/forum?id=MOAmJKj2Uc&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DNeurIPS.cc%2F2025%2FConference%2FAuthors%23your-submissions)">NeurIPS 2025</a>],
-which combines ZO optimization with unbalanced server-client updates to reduce communication
-rounds and mitigate straggler-induced latency in split federated learning. Building on the
-potential of ZO for resource-constrained training, we develop <b>HOSL</b>
-[<a href="https://ieeexplore-ieee-org.ezproxy.rit.edu/abstract/document/11568241?casa_token=6jvuUacC4HYAAAAA:h32CDnKJ1ba9rtTLxd2oNf-SiahOXOPDzaKidbI8DDYB51aOKZFoY8_59MmXmacY2I2vSLuHdA">WiOpt 2026</a>],
-a hybrid-order framework that combines memory-efficient ZO optimization on constrained clients
-with first-order optimization on powerful servers. We further extend ZO to model-parallel
-LLM fine-tuning with <b>SparQ</b>
-[<a href="https://openreview.net/forum?id=9wpm4fbBJI&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DTMLR%2FAuthors%23your-submissions)">TMLR 2026</a>],
-which integrates ZO optimization with activation sparsity to jointly reduce memory and
-communication overhead. Together, these methods demonstrate how ZO optimization can enable
-scalable training across heterogeneous and resource-constrained computing environments.
-</p>
-
-<h2>Project II: Federated Learning</h2>
-
-<h3>Federated Learning under Arbitrary Client Participation</h3>
-
-<div id="focus-pdf"></div>
-<p id="focus-pdf-status">Loading focus...</p>
-
-<script type="text/javascript">
-  const focusPdfContainer = document.getElementById("focus-pdf");
-  const focusPdfStatus = document.getElementById("focus-pdf-status");
-
-  pdfjsLib.getDocument("assets/figures/focus.pdf").promise.then(function (pdf) {
-    const pages = [];
-
-    for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
-      pages.push(pdf.getPage(pageNumber));
-    }
-
-    return Promise.all(pages).then(function (loadedPages) {
-      return Promise.all(loadedPages.map(function (page) {
-        const viewport = page.getViewport({ scale: 8 });
-        const canvas = document.createElement("canvas");
-        const context = canvas.getContext("2d");
-
-        canvas.width = viewport.width;
-        canvas.height = viewport.height;
-        canvas.style.width = "65%";
-        canvas.style.height = "auto";
-        canvas.style.display = "block";
-        canvas.style.marginBottom = "1em";
-        focusPdfContainer.appendChild(canvas);
-
-        return page.render({ canvasContext: context, viewport: viewport }).promise;
-      }));
-    });
-  }).then(function () {
-    focusPdfStatus.remove();
-  }).catch(function () {
-    focusPdfStatus.innerHTML = '<a href="assets/figures/focus.pdf">Open focus.pdf</a>';
-  });
-</script>
-
-
-<p>
-FL in practice often operates with only a subset of clients participating in
-each communication round. When client availability is heterogeneous and unpredictable, such 
-arbitrary client participation can introduce persistent optimization bias and prevent
-conventional FL methods from converging to the desired global solution.
-We address this challenge with <b>FAST</b> [<a href="https://www.ijcai.org/proceedings/2025/0628.pdf">IJCAI 2025</a>], 
-a lightweight mechanism for FL under arbitrary client participation. We further develop <b>FOCUS</b>
-[<a href="https://openreview.net/forum?id=TeocEZCWnr">NeurIPS 2025</a>], which reinterprets
-FL through the lens of <b>decentralized optimization over time-varying graphs</b>.
-By modeling client participation, local updates, and aggregation as stochastic matrix operations,
-FOCUS introduces a push-pull strategy that transforms participation-induced bias into delayed gradient information. 
-This perspective enables exact linear convergence under arbitrary client participation without knowing 
-or estimating client participation probabilities, and provides a principled connection between federated and decentralized optimization.
-</p>
-
-<h3>Communication-Efficient Federated Learning</h3>
-
-<p>See Project I: Zeroth-Order Optimization for Federated LLM Fine-Tuning.</p>
-
-<h2>Project III: Understanding Learning and Optimization Mechanisms.</h2>
-
-<div id="sl-pdf"></div>
-<p id="sl-pdf-status">Loading sl...</p>
-
-<script type="text/javascript">
-  const slPdfContainer = document.getElementById("sl-pdf");
-  const slPdfStatus = document.getElementById("sl-pdf-status");
-
-  pdfjsLib.getDocument("assets/figures/subliminal-learning.pdf").promise.then(function (pdf) {
-    const pages = [];
-
-    for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
-      pages.push(pdf.getPage(pageNumber));
-    }
-
-    return Promise.all(pages).then(function (loadedPages) {
-      return Promise.all(loadedPages.map(function (page) {
-        const viewport = page.getViewport({ scale: 8 });
-        const canvas = document.createElement("canvas");
-        const context = canvas.getContext("2d");
-
-        canvas.width = viewport.width;
-        canvas.height = viewport.height;
-        canvas.style.width = "65%";
-        canvas.style.height = "auto";
-        canvas.style.display = "block";
-        canvas.style.marginBottom = "1em";
-        slPdfContainer.appendChild(canvas);
-
-        return page.render({ canvasContext: context, viewport: viewport }).promise;
-      }));
-    });
-  }).then(function () {
-    slPdfStatus.remove();
-  }).catch(function () {
-    slPdfStatus.innerHTML = '<a href="assets/figures/subliminal-learning.pdf">Open subliminal-learning.pdf</a>';
-  });
-</script>
-
-<p>
-This project is driven by a fundamental question: <b>WHY do certain learning/optimization approaches work?</b>
-First, we ask why <b>zeroth-order optimization</b>, despite its classical dimension-dependent
-limitations, can effectively fine-tune LLMs with billions of parameters. We answer this question by connecting 
-ZO learning dynamics to first-order learning through random projection theory, showing that the approximation 
-quality can depend primarily on the number of perturbations and output dimension rather than the massive parameter dimension [<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>]. 
-Second, we ask why <b>subliminal learning</b> works: how can a student acquire task knowledge from seemingly
-unrelated outputs without explicit task supervision? Using the empirical Neural Tangent
-Kernel, we characterize how learning signals propagate from ghost-output supervision
-to task predictions, revealing the mechanism behind this unexpected knowledge transfer and
-the key conditions that determine when it occurs [<a href="https://arxiv.org/abs/2609.23260">Arxiv</a>]. Together, these works seek to explain not
-only whether a learning approach works, but fundamentally why it works.
-</p>
-
-
-
-</td>
-</tr>
-</table>
-
+        <h2>Project III: Understanding Learning and Optimization Mechanisms.</h2>
+        <div class="pdf-figure" data-pdf-src="assets/figures/subliminal-learning.pdf" data-pdf-scale="8">
+          <p class="pdf-figure-status">Loading figure...</p>
+        </div>
+        <p>
+          This project is driven by a fundamental question: <b>WHY do certain learning/optimization approaches work?</b>
+          First, we ask why <b>zeroth-order optimization</b>, despite its classical dimension-dependent
+          limitations, can effectively fine-tune LLMs with billions of parameters. We answer this question by connecting
+          ZO learning dynamics to first-order learning through random projection theory, showing that the approximation
+          quality can depend primarily on the number of perturbations and output dimension rather than the massive parameter dimension
+          [<a href="https://openreview.net/forum?id=UTIylOfVUb&referrer=%5BAuthor%20Console%5D(%2Fgroup%3Fid%3DICML.cc%2F2026%2FConference%2FAuthors%23your-submissions)">ICML 2026</a>].
+          Second, we ask why <b>subliminal learning</b> works: how can a student acquire task knowledge from seemingly
+          unrelated outputs without explicit task supervision? Using the empirical Neural Tangent
+          Kernel, we characterize how learning signals propagate from ghost-output supervision
+          to task predictions, revealing the mechanism behind this unexpected knowledge transfer and
+          the key conditions that determine when it occurs [<a href="https://arxiv.org/abs/2609.23260">Arxiv</a>].
+          Together, these works seek to explain not only whether a learning approach works, but fundamentally why it works.
+        </p>
+      </td>
+    </tr>
+  </table>
 </body>
+
 </html>

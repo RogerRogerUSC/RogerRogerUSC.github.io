@@ -202,6 +202,16 @@ img {
   min-width: 0;
 }
 
+.hero-text h1 {
+  font-family: "Newsreader", Georgia, serif;
+  font-size: 56px;
+  font-weight: 500;
+  font-optical-sizing: auto;
+  letter-spacing: -0.01em;
+  line-height: 1.05;
+  margin-bottom: 10px;
+}
+
 .hero-email {
   display: flex;
   align-items: center;
@@ -296,30 +306,6 @@ img {
   object-fit: cover;
   border-radius: 6px;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.16), 0 6px 20px rgba(0, 0, 0, 0.14);
-}
-
-.interests-block {
-  margin-bottom: 34px;
-}
-
-.interest-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 0 0 18px;
-  padding: 0;
-  list-style: none;
-}
-
-.interest-tag {
-  display: inline-block;
-  padding: 4px 13px;
-  border-radius: 999px;
-  background: var(--accent-soft);
-  border: 1px solid var(--accent-border);
-  color: var(--accent-tag-text);
-  font-size: 0.9em;
-  font-weight: 700;
 }
 
 .news-timeline {
@@ -764,6 +750,10 @@ img {
   .hero-section {
     flex-direction: column-reverse;
     gap: 22px;
+  }
+
+  .hero-text h1 {
+    font-size: 42px;
   }
 
   .hero-photo-wrap {

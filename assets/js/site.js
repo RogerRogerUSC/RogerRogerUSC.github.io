@@ -56,10 +56,10 @@
 
     document.querySelectorAll(".bibtex-copy-btn").forEach(function (button) {
       button.addEventListener("click", function () {
-        var box = button.closest(".bibtex-box");
-        var code = box && box.querySelector(".bibtex-code");
-        if (code) {
-          copyText(code.textContent.trim(), button);
+        var item = button.closest("li");
+        var tpl = item && item.querySelector(".bibtex-data");
+        if (tpl) {
+          copyText(tpl.content.textContent.trim(), button);
         }
       });
     });
@@ -143,22 +143,6 @@
     });
   }
 
-  function initBibtexToggles() {
-    document.querySelectorAll(".bibtex-toggle-btn").forEach(function (button) {
-      button.addEventListener("click", function () {
-        var item = button.closest("li");
-        var box = item && item.querySelector(".bibtex-box");
-        if (!box) {
-          return;
-        }
-
-        var isOpen = box.classList.toggle("is-open");
-        button.classList.toggle("is-active", isOpen);
-        button.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      });
-    });
-  }
-
   function initLightbox() {
     var figureImages = document.querySelectorAll(".research-figure img");
     if (!figureImages.length) {
@@ -228,6 +212,5 @@
   initNewsToggle();
   initPublicationLabels();
   initPublicationFilters();
-  initBibtexToggles();
   initLightbox();
 })();

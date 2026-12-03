@@ -13,6 +13,15 @@
         return;
       }
 
+      if (trigger.querySelector(".bibtex-copied-label")) {
+        trigger.classList.add("is-copied");
+        window.clearTimeout(trigger._copyTimer);
+        trigger._copyTimer = window.setTimeout(function () {
+          trigger.classList.remove("is-copied");
+        }, 1800);
+        return;
+      }
+
       var originalLabel = trigger.getAttribute("data-label") || trigger.textContent;
       trigger.setAttribute("data-label", originalLabel);
       trigger.textContent = "Copied!";

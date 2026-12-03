@@ -228,7 +228,7 @@ img {
 .hero-socials {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 16px;
   margin-bottom: 18px;
 }
 
@@ -236,25 +236,22 @@ img {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
-  border-radius: 3px;
-  border: 1px solid var(--border-light);
-  background: var(--bg-subtle);
+  padding: 2px 0;
+  border: none;
+  background: transparent;
   color: var(--text-muted);
-  transition: background-color 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+  transition: color 0.15s ease, transform 0.15s ease;
 }
 
 .hero-socials a:hover {
-  background: var(--accent-soft);
-  border-color: var(--accent-border);
+  border: none;
   color: var(--accent);
-  border-bottom: 1px solid var(--accent-border);
+  transform: translateY(-1px);
 }
 
 .hero-socials svg {
-  width: 18px;
-  height: 18px;
+  width: 21px;
+  height: 21px;
   display: block;
   fill: currentColor;
 }
@@ -515,7 +512,7 @@ img {
 .workshop-papers {
   list-style-type: none;
   padding-left: 38px;
-  margin: 12px 0 24px;
+  margin: 4px 0 24px;
 }
 
 .journal-papers > li,
@@ -523,20 +520,17 @@ img {
 .preprint-papers > li,
 .workshop-papers > li {
   position: relative;
-  padding: 14px 16px;
-  margin-bottom: 14px;
-  border: 1px solid var(--border-light);
-  border-radius: 8px;
-  background: #ffffff;
-  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+  padding: 15px 0;
+  margin-bottom: 0;
+  border-bottom: 1px solid var(--border-light);
 }
 
-.journal-papers > li:hover,
-.conference-papers > li:hover,
-.preprint-papers > li:hover,
-.workshop-papers > li:hover {
-  border-color: var(--accent-border);
-  box-shadow: 0 3px 10px rgba(var(--accent-rgb), 0.08);
+.journal-papers > li:last-child,
+.conference-papers > li:last-child,
+.preprint-papers > li:last-child,
+.workshop-papers > li:last-child {
+  border-bottom: none;
+  padding-bottom: 4px;
 }
 
 .journal-papers > li::before,
@@ -546,7 +540,7 @@ img {
   content: attr(data-label);
   position: absolute;
   right: calc(100% + 12px);
-  top: 16px;
+  top: 17px;
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.82em;
   color: var(--text-subtle);
@@ -581,16 +575,115 @@ img {
   font-weight: 700;
 }
 
+.pub-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 12px;
+  margin-top: 2px;
+}
+
 .pub-venue {
   font-size: 0.96em;
   color: var(--text);
   line-height: 1.45;
-  margin-bottom: 2px;
 }
 
 .pub-meta {
   color: var(--text-subtle);
   font-size: 0.92em;
+}
+
+.pub-links {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 2px 8px;
+  padding-left: 12px;
+  border-left: 1px solid #d6d6d6;
+  font-size: 0.88em;
+  line-height: 1.2;
+}
+
+.pub-link {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  border: none;
+  border-bottom: 1px solid transparent;
+  background: none;
+  color: #444444;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.pub-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
+.pub-link.is-copied,
+.pub-link.is-copied:hover {
+  color: #047857;
+  font-weight: 700;
+  border-bottom-color: transparent;
+}
+
+.pub-link-icon {
+  border-bottom: none;
+  transition: opacity 0.15s ease;
+}
+
+.pub-link-icon:hover {
+  border-bottom: none;
+  opacity: 0.68;
+}
+
+.pub-link-icon.is-copied:hover {
+  opacity: 1;
+}
+
+.arxiv-logo {
+  display: inline-block;
+  height: 1.22em;
+  width: auto;
+  vertical-align: -0.35em;
+}
+
+.github-logo {
+  display: inline-block;
+  height: 1.05em;
+  width: 1.05em;
+  vertical-align: -0.17em;
+}
+
+.bibtex-logo {
+  display: inline-block;
+  height: 1.08em;
+  width: auto;
+  vertical-align: -0.33em;
+}
+
+.bibtex-copied-label {
+  display: none;
+}
+
+.pub-link-icon.is-copied .bibtex-logo {
+  display: none;
+}
+
+.pub-link-icon.is-copied .bibtex-copied-label {
+  display: inline;
+}
+
+.pub-sep {
+  color: #cccccc;
+  user-select: none;
 }
 
 .pub-actions {
@@ -937,6 +1030,17 @@ img {
   .entry-date,
   .service-year {
     text-align: left;
+  }
+
+  .pub-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+
+  .pub-links {
+    padding-left: 0;
+    border-left: none;
   }
 
   .journal-papers,

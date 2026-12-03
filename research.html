@@ -13,7 +13,7 @@
 </script>
 <meta name="generator" content="jemdoc, see http://jemdoc.jaboc.net/" />
 <meta http-equiv="Content-Type" content="text/html;charset=utf-8" />
-<link rel="stylesheet" href="jemdoc.css" type="text/css" />
+<link rel="stylesheet" href="assets/css/style.css" type="text/css" />
 <title>Zhe Li</title>
 </head>
 
@@ -24,10 +24,10 @@
 <td id="layout-menu">
 <div class="menu-category">Zhe Li</div>
 <div class="menu-item"><a href="index.html">Home</a></div>
-<div class="menu-item"><a href="paper.html">Publication</a></div>
-<div class="menu-item"><a href="project.html" class="current">Research</a></div>
-<div class="menu-item"><a href="service.html">Service</a></div>
-<div class="menu-item"><a href="award.html">Award</a></div>
+<div class="menu-item"><a href="publications.html">Publication</a></div>
+<div class="menu-item"><a href="research.html" class="current">Research</a></div>
+<div class="menu-item"><a href="services.html">Service</a></div>
+<div class="menu-item"><a href="awards.html">Award</a></div>
 </td>
 
 <td id="layout-content">
@@ -64,7 +64,7 @@
   const pdfContainer = document.getElementById("calculation-pdf");
   const pdfStatus = document.getElementById("calculation-pdf-status");
 
-  pdfjsLib.getDocument("material/calculation.pdf").promise.then(function (pdf) {
+  pdfjsLib.getDocument("assets/figures/zo-learning-dynamics.pdf").promise.then(function (pdf) {
     const pages = [];
 
     for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
@@ -91,7 +91,7 @@
   }).then(function () {
     pdfStatus.remove();
   }).catch(function () {
-    pdfStatus.innerHTML = '<a href="material/calculation.pdf">Open calculation.pdf</a>';
+    pdfStatus.innerHTML = '<a href="assets/figures/zo-learning-dynamics.pdf">Open zo-learning-dynamics.pdf</a>';
   });
 </script>
 
@@ -157,7 +157,7 @@ scalable training across heterogeneous and resource-constrained computing enviro
   const focusPdfContainer = document.getElementById("focus-pdf");
   const focusPdfStatus = document.getElementById("focus-pdf-status");
 
-  pdfjsLib.getDocument("material/focus.pdf").promise.then(function (pdf) {
+  pdfjsLib.getDocument("assets/figures/focus.pdf").promise.then(function (pdf) {
     const pages = [];
 
     for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
@@ -184,7 +184,7 @@ scalable training across heterogeneous and resource-constrained computing enviro
   }).then(function () {
     focusPdfStatus.remove();
   }).catch(function () {
-    focusPdfStatus.innerHTML = '<a href="material/focus.pdf">Open focus.pdf</a>';
+    focusPdfStatus.innerHTML = '<a href="assets/figures/focus.pdf">Open focus.pdf</a>';
   });
 </script>
 
@@ -217,7 +217,7 @@ or estimating client participation probabilities, and provides a principled conn
   const slPdfContainer = document.getElementById("sl-pdf");
   const slPdfStatus = document.getElementById("sl-pdf-status");
 
-  pdfjsLib.getDocument("material/sl.pdf").promise.then(function (pdf) {
+  pdfjsLib.getDocument("assets/figures/subliminal-learning.pdf").promise.then(function (pdf) {
     const pages = [];
 
     for (let pageNumber = 1; pageNumber <= pdf.numPages; pageNumber += 1) {
@@ -244,7 +244,7 @@ or estimating client participation probabilities, and provides a principled conn
   }).then(function () {
     slPdfStatus.remove();
   }).catch(function () {
-    slPdfStatus.innerHTML = '<a href="material/sl.pdf">Open sl.pdf</a>';
+    slPdfStatus.innerHTML = '<a href="assets/figures/subliminal-learning.pdf">Open subliminal-learning.pdf</a>';
   });
 </script>
 

@@ -67,8 +67,8 @@
 
   function initNewsToggle() {
     var newsList = document.getElementById("news-list");
-    var showMoreLink = document.getElementById("show-more-news");
-    if (!newsList || !showMoreLink) {
+    var toggleBtn = document.getElementById("show-more-news");
+    if (!newsList || !toggleBtn) {
       return;
     }
 
@@ -78,18 +78,23 @@
       return;
     }
 
-    for (var i = visibleNewsCount; i < newsItems.length; i += 1) {
-      newsItems[i].classList.add("is-hidden");
+    var hiddenCount = newsItems.length - visibleNewsCount;
+    var isExpanded = false;
+
+    function renderState() {
+      for (var i = visibleNewsCount; i < newsItems.length; i += 1) {
+        newsItems[i].classList.toggle("is-hidden", !isExpanded);
+      }
+      toggleBtn.textContent = isExpanded ? "Show less" : "Show more (" + hiddenCount + ")";
+      toggleBtn.setAttribute("aria-expanded", isExpanded ? "true" : "false");
     }
 
-    showMoreLink.textContent = "Show more (" + (newsItems.length - visibleNewsCount) + ")";
-    showMoreLink.classList.add("is-visible");
-    showMoreLink.addEventListener("click", function (event) {
+    renderState();
+    toggleBtn.classList.add("is-visible");
+    toggleBtn.addEventListener("click", function (event) {
       event.preventDefault();
-      for (var j = visibleNewsCount; j < newsItems.length; j += 1) {
-        newsItems[j].classList.remove("is-hidden");
-      }
-      showMoreLink.classList.remove("is-visible");
+      isExpanded = !isExpanded;
+      renderState();
     });
   }
 

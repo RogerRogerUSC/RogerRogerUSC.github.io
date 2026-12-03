@@ -406,8 +406,8 @@ img {
 
 .entry-item {
   display: grid;
-  grid-template-columns: 215px minmax(0, 1fr);
-  gap: 4px 20px;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 4px 24px;
   padding: 8px 0;
   border-bottom: 1px solid var(--border-light);
   align-items: baseline;
@@ -421,6 +421,7 @@ img {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   font-size: 0.84em;
   color: var(--text-subtle);
+  text-align: right;
   white-space: nowrap;
 }
 
@@ -789,6 +790,10 @@ img {
   .awards-timeline li {
     grid-template-columns: 1fr;
     gap: 2px;
+  }
+
+  .entry-date {
+    text-align: left;
   }
 
   .journal-papers,

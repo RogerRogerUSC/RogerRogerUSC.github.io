@@ -3,10 +3,13 @@
    ========================================================================== */
 
 :root {
-  --accent: #d56e20;
-  --accent-dark: #a85012;
-  --accent-soft: #fdf4ec;
-  --accent-border: #f0cfb4;
+  --accent: #9b2c2c;
+  --accent-dark: #742020;
+  --accent-soft: #fdf2f2;
+  --accent-hover-bg: #f8dfdf;
+  --accent-border: #efcaca;
+  --accent-tag-text: #5c1919;
+  --accent-rgb: 155, 44, 44;
   --text: #111111;
   --text-muted: #2b2b2b;
   --text-subtle: #555555;
@@ -176,7 +179,7 @@ img {
 }
 
 a.venue-badge:hover {
-  background: #fae5d1;
+  background: var(--accent-hover-bg);
   border-color: var(--accent);
   color: var(--accent-dark);
   border-bottom: 1px solid var(--accent);
@@ -280,7 +283,7 @@ a.venue-badge:hover {
   border-radius: 999px;
   background: var(--accent-soft);
   border: 1px solid var(--accent-border);
-  color: #3d2817;
+  color: var(--accent-tag-text);
   font-size: 0.9em;
   font-weight: 700;
 }
@@ -298,8 +301,8 @@ a.venue-badge:hover {
 
 .news-item {
   display: grid;
-  grid-template-columns: 78px minmax(0, 1fr);
-  gap: 4px 16px;
+  grid-template-columns: 86px minmax(0, 1fr);
+  gap: 4px 18px;
   padding: 9px 0;
   border-bottom: 1px solid var(--border-light);
   align-items: baseline;
@@ -374,8 +377,8 @@ a.venue-badge:hover {
 
 .entry-item {
   display: grid;
-  grid-template-columns: 165px minmax(0, 1fr);
-  gap: 4px 16px;
+  grid-template-columns: 215px minmax(0, 1fr);
+  gap: 4px 20px;
   padding: 8px 0;
   border-bottom: 1px solid var(--border-light);
   align-items: baseline;
@@ -467,7 +470,7 @@ a.venue-badge:hover {
 .preprint-papers > li:hover,
 .workshop-papers > li:hover {
   border-color: var(--accent-border);
-  box-shadow: 0 3px 10px rgba(213, 110, 32, 0.08);
+  box-shadow: 0 3px 10px rgba(var(--accent-rgb), 0.08);
 }
 
 .journal-papers > li::before,
@@ -585,7 +588,7 @@ a.venue-badge:hover {
 
 .research-figure:hover {
   border-color: var(--accent-border);
-  box-shadow: 0 4px 16px rgba(213, 110, 32, 0.1);
+  box-shadow: 0 4px 16px rgba(var(--accent-rgb), 0.1);
 }
 
 .research-figure img {
@@ -701,8 +704,8 @@ a.venue-badge:hover {
 
 .awards-timeline li {
   display: grid;
-  grid-template-columns: 112px minmax(0, 1fr);
-  gap: 4px 16px;
+  grid-template-columns: 128px minmax(0, 1fr);
+  gap: 4px 18px;
   padding: 9px 0;
   border-bottom: 1px solid var(--border-light);
   align-items: baseline;

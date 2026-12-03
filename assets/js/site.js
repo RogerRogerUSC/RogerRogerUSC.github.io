@@ -222,6 +222,34 @@
     });
   }
 
+  function initThemeToggle() {
+    var toggle = document.getElementById("theme-toggle");
+    if (!toggle) {
+      return;
+    }
+
+    function syncLabel() {
+      var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      var label = isDark ? "Switch to light mode" : "Switch to dark mode";
+      toggle.setAttribute("aria-label", label);
+      toggle.setAttribute("title", label);
+    }
+
+    syncLabel();
+    toggle.addEventListener("click", function () {
+      var isDark = document.documentElement.getAttribute("data-theme") === "dark";
+      if (isDark) {
+        document.documentElement.removeAttribute("data-theme");
+        try { localStorage.setItem("theme", "light"); } catch (e) {}
+      } else {
+        document.documentElement.setAttribute("data-theme", "dark");
+        try { localStorage.setItem("theme", "dark"); } catch (e) {}
+      }
+      syncLabel();
+    });
+  }
+
+  initThemeToggle();
   initCopyButtons();
   initNewsToggle();
   initPublicationLabels();

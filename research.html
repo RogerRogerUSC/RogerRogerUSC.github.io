@@ -17,8 +17,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500&amp;family=Lato:ital,wght@0,400;0,700;1,400;1,700&amp;display=swap" />
-  <link rel="stylesheet" href="assets/css/style.css?v=20261203x" />
-  <script defer src="assets/js/site.js?v=20261203x"></script>
+  <link rel="stylesheet" href="assets/css/style.css?v=20261203af" />
+  <script defer src="assets/js/site.js?v=20261203af"></script>
 </head>
 
 <body>
@@ -36,7 +36,25 @@
     <main>
       <h1 class="page-heading">Research Projects</h1>
 
-      <section>
+      <nav class="research-overview" aria-label="Research topics">
+        <a class="overview-card" href="#project-zo">
+          <span class="overview-num">01</span>
+          <span class="overview-title">Zeroth-Order Optimization</span>
+          <span class="overview-desc">Scaling zeroth-order optimization to billion-parameter LLMs and edge devices.</span>
+        </a>
+        <a class="overview-card" href="#project-fl">
+          <span class="overview-num">02</span>
+          <span class="overview-title">Federated Learning</span>
+          <span class="overview-desc">Exact convergence under arbitrary client participation and low communication.</span>
+        </a>
+        <a class="overview-card" href="#project-mechanisms">
+          <span class="overview-num">03</span>
+          <span class="overview-title">Learning &amp; Optimization Mechanisms</span>
+          <span class="overview-desc">Kernel-based theory explaining why modern learning methods work.</span>
+        </a>
+      </nav>
+
+      <section id="project-zo" class="research-section">
         <h2>Project I: Zeroth-Order Optimization</h2>
 
         <h3>Understanding Learning Dynamics of Zeroth-Order Optimization</h3>
@@ -66,8 +84,12 @@
           rather than the massive parameter dimension. This provides a new explanation for why ZO
           optimization can remain effective even for highly overparameterized models.
         </p>
+        <div class="project-papers">
+          <span class="project-papers-label">Key Papers:</span>
+          <a class="action-btn" href="https://openreview.net/forum?id=UTIylOfVUb">ZO Learning Dynamics &middot; ICML 2026</a>
+        </div>
 
-        <h3>Zeroth-Order Optimization for Federated LLM Fine-Tuning</h3>
+        <h3 id="zo-federated-llm">Zeroth-Order Optimization for Federated LLM Fine-Tuning</h3>
         <p>
           Scaling federated learning (FL) to LLMs is fundamentally constrained by the cost of communicating
           high-dimensional model updates. To achieve <span class="text-highlight">dimension-free communication</span> in FL, we first address this challenge with <b>DeComFL</b>
@@ -82,6 +104,12 @@
           Together, these methods establish ZO optimization as a new communication
           primitive for scalable, efficient, and robust FL.
         </p>
+        <div class="project-papers">
+          <span class="project-papers-label">Key Papers:</span>
+          <a class="action-btn" href="https://openreview.net/forum?id=omrLHFzC37">DeComFL &middot; ICLR 2025</a>
+          <a class="action-btn" href="https://openreview.net/forum?id=lJqssVKeR7">HiSo &middot; ICLR 2026</a>
+          <a class="action-btn" href="https://ieeexplore.ieee.org/document/11443933">ZO-SignSGD &middot; Asilomar 2025</a>
+        </div>
 
         <h3>Zeroth-Order Optimization for Resource-Constrained Training</h3>
         <p>
@@ -100,9 +128,15 @@
           communication overhead. Together, these methods demonstrate how ZO optimization can enable
           scalable training across heterogeneous and resource-constrained computing environments.
         </p>
+        <div class="project-papers">
+          <span class="project-papers-label">Key Papers:</span>
+          <a class="action-btn" href="https://openreview.net/forum?id=MOAmJKj2Uc">MU-SplitFed &middot; NeurIPS 2025</a>
+          <a class="action-btn" href="https://ieeexplore.ieee.org/document/11568241">HOSL &middot; WiOpt 2026</a>
+          <a class="action-btn" href="https://openreview.net/forum?id=9wpm4fbBJI">SparQ &middot; TMLR 2026</a>
+        </div>
       </section>
 
-      <section>
+      <section id="project-fl" class="research-section">
         <h2>Project II: Federated Learning</h2>
 
         <h3>Federated Learning under Arbitrary Client Participation</h3>
@@ -133,12 +167,17 @@
           This perspective enables exact linear convergence under arbitrary client participation without knowing
           or estimating client participation probabilities, and provides a principled connection between federated and decentralized optimization.
         </p>
+        <div class="project-papers">
+          <span class="project-papers-label">Key Papers:</span>
+          <a class="action-btn" href="https://www.ijcai.org/proceedings/2025/0628.pdf">FAST &middot; IJCAI 2025</a>
+          <a class="action-btn" href="https://openreview.net/forum?id=TeocEZCWnr">FOCUS &middot; NeurIPS 2025</a>
+        </div>
 
         <h3>Communication-Efficient Federated Learning</h3>
-        <p>See Project I: Zeroth-Order Optimization for Federated LLM Fine-Tuning.</p>
+        <p>See <a href="#zo-federated-llm">Project I: Zeroth-Order Optimization for Federated LLM Fine-Tuning</a>.</p>
       </section>
 
-      <section>
+      <section id="project-mechanisms" class="research-section">
         <h2>Project III: Understanding Learning and Optimization Mechanisms</h2>
         <figure class="research-figure">
           <img
@@ -167,6 +206,11 @@
           the key conditions that determine when it occurs [<a href="https://arxiv.org/abs/2609.23260">arXiv</a>].
           Together, these works seek to explain not only whether a learning approach works, but fundamentally why it works.
         </p>
+        <div class="project-papers">
+          <span class="project-papers-label">Key Papers:</span>
+          <a class="action-btn" href="https://openreview.net/forum?id=UTIylOfVUb">ZO Learning Dynamics &middot; ICML 2026</a>
+          <a class="action-btn" href="https://arxiv.org/abs/2609.23260">Subliminal Learning &middot; arXiv 2026</a>
+        </div>
       </section>
     </main>
   </div>

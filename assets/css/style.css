@@ -739,14 +739,42 @@ img {
    Services & Awards Pages
    ========================================================================== */
 
-.clean-list {
-  margin: 0 0 22px;
-  padding-left: 22px;
+.service-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
 }
 
-.clean-list li {
-  margin-bottom: 8px;
-  line-height: 1.55;
+.service-item {
+  display: grid;
+  grid-template-columns: 165px minmax(0, 1fr) auto;
+  gap: 4px 20px;
+  padding: 9px 0;
+  border-bottom: 1px solid var(--border-light);
+  align-items: baseline;
+}
+
+.service-item:last-child {
+  border-bottom: none;
+}
+
+.service-abbr {
+  font-weight: 700;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.service-name {
+  color: var(--text);
+  line-height: 1.5;
+}
+
+.service-year {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85em;
+  color: var(--text-subtle);
+  text-align: right;
+  white-space: nowrap;
 }
 
 .awards-by-year {
@@ -832,12 +860,14 @@ img {
   }
 
   .news-item,
-  .award-year-group {
+  .award-year-group,
+  .service-item {
     grid-template-columns: 1fr;
     gap: 4px;
   }
 
-  .entry-date {
+  .entry-date,
+  .service-year {
     text-align: left;
   }
 

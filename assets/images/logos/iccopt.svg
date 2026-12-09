@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" width="80" height="80">
+  <polygon points="40,0 22,18 40,40" fill="#e4736f" />
+  <polygon points="22,18 9,31 40,40" fill="#fcf8d3" />
+  <polygon points="9,31 0,40 40,80 40,40" fill="#e4736f" />
+  <polygon points="40,0 56,16 40,40" fill="#cf463c" />
+  <polygon points="56,16 80,40 70,50 40,40" fill="#fce156" />
+  <polygon points="70,50 40,80 40,40" fill="#cf463c" />
+</svg>

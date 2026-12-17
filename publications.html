@@ -59,11 +59,10 @@
       </p>
 
       <div class="pub-filters" role="group" aria-label="Filter publications by category">
-        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (14)</button>
+        <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (13)</button>
         <button type="button" class="filter-btn" data-filter="preprints" aria-pressed="false">Preprints (2)</button>
-        <button type="button" class="filter-btn" data-filter="conferences" aria-pressed="false">Conferences (8)</button>
+        <button type="button" class="filter-btn" data-filter="conferences" aria-pressed="false">Conferences (9)</button>
         <button type="button" class="filter-btn" data-filter="journals" aria-pressed="false">Journals (2)</button>
-        <button type="button" class="filter-btn" data-filter="workshops" aria-pressed="false">Workshops (2)</button>
       </div>
 
       <section class="pub-section" data-category="preprints">
@@ -86,6 +85,8 @@
                 <a class="pub-link pub-link-icon" href="https://arxiv.org/abs/2609.23260" title="arXiv" aria-label="arXiv"><img class="arxiv-logo" src="assets/images/logos/arxiv.svg" alt="arXiv" /></a>
                 <span class="pub-sep" aria-hidden="true">&middot;</span>
                 <button type="button" class="pub-link pub-link-icon bibtex-copy-btn" title="Click to copy BibTeX" aria-label="Copy BibTeX"><img class="bibtex-logo" src="assets/images/logos/bibtex.svg" alt="BibTeX" /><span class="bibtex-copied-label" aria-hidden="true">Copied!</span></button>
+                <span class="pub-sep" aria-hidden="true">&middot;</span>
+                <a class="pub-link" href="https://openreview.net/forum?id=hJReiZb93c" title="Workshop: Interpretability as a Science @ NeurIPS 2026">InterpScience @ NeurIPS 2026</a>
               </div>
             </div>
             <template class="bibtex-data">@article{li2026ghost,
@@ -162,6 +163,35 @@
       <section class="pub-section" data-category="conferences">
         <h2>Conference Papers</h2>
         <ol class="conference-papers">
+          <li>
+            <div class="pub-title">
+              <a href="https://openreview.net/forum?id=RBnIugC2ZF">
+                SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits
+              </a>
+            </div>
+            <div class="pub-authors">
+              Yujia Cai, <strong class="author-self">Zhe Li</strong>, Chaowen Guan,
+              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
+            </div>
+            <div class="pub-footer">
+              <div class="pub-venue">
+                <a class="venue-badge" href="https://iclr.cc/Conferences/2027" target="_blank" rel="noopener noreferrer" title="International Conference on Learning Representations, 2027">ICLR 2027</a>
+                <span class="pub-meta">(acceptance rate: 24%)</span>
+              </div>
+              <div class="pub-links">
+                <button type="button" class="pub-link pub-link-icon bibtex-copy-btn" title="Click to copy BibTeX" aria-label="Copy BibTeX"><img class="bibtex-logo" src="assets/images/logos/bibtex.svg" alt="BibTeX" /><span class="bibtex-copied-label" aria-hidden="true">Copied!</span></button>
+                <span class="pub-sep" aria-hidden="true">&middot;</span>
+                <a class="pub-link" href="https://openreview.net/forum?id=zazsHl7Tdo" title="Workshop: Secure and Trustworthy Quantum Machine Learning @ NeurIPS 2026">SaTQuML @ NeurIPS 2026</a>
+              </div>
+            </div>
+            <template class="bibtex-data">@inproceedings{cai2027sgiq,
+  title     = {SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits},
+  author    = {Cai, Yujia and Li, Zhe and Guan, Chaowen and Yang, Haibo},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027}
+}</template>
+          </li>
+
           <li>
             <div class="pub-title">
               <a href="https://openreview.net/forum?id=UTIylOfVUb">
@@ -475,102 +505,6 @@
   author  = {Chen, Zhiyuan and Nava-Camal, Vanessa and Roy, Tiash and Li, Zhe and Tang, Yiming and Zhang, Xueling and Yang, Haibo},
   journal = {IEEE Software},
   year    = {2026}
-}</template>
-          </li>
-        </ol>
-      </section>
-
-      <section class="pub-section" data-category="workshops">
-        <h2>Workshop Papers</h2>
-        <ol class="workshop-papers">
-          <!--
-          <li>
-            <div class="pub-title">
-              <a href="https://openreview.net/forum?id=pezODLJ0Fc">
-                Democratizing LLM Training Across Geo-Distributed Heterogeneous Compute: A Systems Position and Roadmap
-              </a>
-            </div>
-            <div class="pub-authors">
-              <a href="https://ziyueluocs.github.io/" class="normal-link">Ziyue Luo</a>, Jiaxuan Cai,
-              Cedric Le Denmat,
-              <a href="https://srijith1996.github.io/" class="normal-link">Srijith Nair</a>,
-              <a href="https://atinourzad.github.io/" class="normal-link">Fatemeh Nourzad</a>,
-              Rohith Krishnan Sudha, Qinhang Wu, Jifan Zhang, Sungjae Lee, <strong class="author-self">Zhe Li</strong>,
-              Peiwen Qiu, Siddharth Shah, Rishabh Sharma, Sundararajan Srinivasan, Yinglun Xia,
-              Xue Zheng, Zidong Liu,
-              <a href="https://scholar.google.com/citations?user=LuF6KX4AAAAJ&amp;hl=en" class="normal-link">Bicheng Ying</a>,
-              <a href="https://genesys-lab.org/" class="normal-link">Kaushik Chowdhury</a>,
-              <a href="https://www.andrew.cmu.edu/user/gaurij/" class="normal-link">Gauri Joshi</a>,
-              <a href="https://sites.google.com/view/yingbinliang/home" class="normal-link">Yingbin Liang</a>,
-              <a href="https://scholar.google.com/citations?hl=en&amp;user=fn13u8IAAAAJ&amp;view_op=list_works&amp;sortby=pubdate" class="normal-link">Rob Nowak</a>,
-              <a href="https://scholar.google.com/citations?user=2mjUsP8AAAAJ&amp;hl=en" class="normal-link">Srini Parthasarathy</a>,
-              Saurav Prakash, Balaraman Ravindran, Sanjay Shakkottai,
-              <a href="https://u.osu.edu/shroff-11/" class="normal-link">Ness B. Shroff</a>,
-              Sundar Srinivasan,
-              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>,
-              <a href="https://aylinyener.github.io/" class="normal-link">Aylin Yener</a>,
-              <a href="https://kevinliu-osu.github.io/" class="normal-link">Jia Liu</a>.
-            </div>
-            <div class="pub-venue">
-              <i>NeurIPS Workshop on Collaborative, Open, and DECentralized training of Foundation Models (CODEC-FM)</i>, 2026.<br />
-              A shorter version
-              "<a href="https://dl.acm.org/doi/10.1145/3789240.3828748">Toward WAN-Aware LLM Training Across Heterogeneous, Geo-Distributed Sites</a>"
-              has been published at <i>SIGCOMM Workshop on Networks for AI Computing (NAIC)</i> 2026.
-            </div>
-          </li>
-          -->
-
-          <li>
-            <div class="pub-title">
-              <a href="https://arxiv.org/abs/2609.23260">
-                Why Ghost Outputs Teach: Towards a Mechanistic Understanding of Subliminal Learning
-              </a>
-            </div>
-            <div class="pub-authors">
-              <strong class="author-self">Zhe Li</strong>, Bicheng Ying, Chaosheng Dong,
-              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
-            </div>
-            <div class="pub-footer">
-              <div class="pub-venue">
-                <a class="venue-badge" href="https://interpscience.github.io/" target="_blank" rel="noopener noreferrer" title="NeurIPS Workshop on Interpretability as a Science, 2026">InterpScience @ NeurIPS 2026</a>
-              </div>
-              <div class="pub-links">
-                <a class="pub-link pub-link-icon" href="https://arxiv.org/abs/2609.23260" title="arXiv" aria-label="arXiv"><img class="arxiv-logo" src="assets/images/logos/arxiv.svg" alt="arXiv" /></a>
-                <span class="pub-sep" aria-hidden="true">&middot;</span>
-                <button type="button" class="pub-link pub-link-icon bibtex-copy-btn" title="Click to copy BibTeX" aria-label="Copy BibTeX"><img class="bibtex-logo" src="assets/images/logos/bibtex.svg" alt="BibTeX" /><span class="bibtex-copied-label" aria-hidden="true">Copied!</span></button>
-              </div>
-            </div>
-            <template class="bibtex-data">@inproceedings{li2026ghostworkshop,
-  title     = {Why Ghost Outputs Teach: Towards a Mechanistic Understanding of Subliminal Learning},
-  author    = {Li, Zhe and Ying, Bicheng and Dong, Chaosheng and Yang, Haibo},
-  booktitle = {NeurIPS Workshop on Interpretability as a Science (InterpScience)},
-  year      = {2026}
-}</template>
-          </li>
-
-          <li>
-            <div class="pub-title">
-              <a href="https://openreview.net/forum?id=zazsHl7Tdo">
-                SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits
-              </a>
-            </div>
-            <div class="pub-authors">
-              Yujia Cai, <strong class="author-self">Zhe Li</strong>, Chaowen Guan,
-              <a href="https://haibo-yang-osu.github.io/homepage/" class="normal-link">Haibo Yang</a>.
-            </div>
-            <div class="pub-footer">
-              <div class="pub-venue">
-                <a class="venue-badge" href="https://satquml.github.io/" target="_blank" rel="noopener noreferrer" title="NeurIPS Workshop on Secure and Trustworthy Quantum Machine Learning, 2026">SaTQuML @ NeurIPS 2026</a>
-              </div>
-              <div class="pub-links">
-                <button type="button" class="pub-link pub-link-icon bibtex-copy-btn" title="Click to copy BibTeX" aria-label="Copy BibTeX"><img class="bibtex-logo" src="assets/images/logos/bibtex.svg" alt="BibTeX" /><span class="bibtex-copied-label" aria-hidden="true">Copied!</span></button>
-              </div>
-            </div>
-            <template class="bibtex-data">@inproceedings{cai2026sgiq,
-  title     = {SGIQ: Sparse-Gradient-Informed Gradient Estimation for Variational Quantum Circuits},
-  author    = {Cai, Yujia and Li, Zhe and Guan, Chaowen and Yang, Haibo},
-  booktitle = {NeurIPS Workshop on Secure and Trustworthy Quantum Machine Learning (SaTQuML)},
-  year      = {2026}
 }</template>
           </li>
         </ol>
